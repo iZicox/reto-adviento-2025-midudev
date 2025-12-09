@@ -1,0 +1,30 @@
+5:03:32 Microsoft.Shutdown.TabStripModel.CloseWebContentses_FastShutdown
+5:03:32 Microsoft.Shutdown.TabStripModel.ShouldRunUnloadListenerBeforeClosing_false
+5:03:32 Tab2 RenderProcessGone
+5:03:32 Microsoft.UnloadController.ClearUnloadState
+5:03:32 Microsoft.Shutdown.TabStripModel.RunUnloadListenerBeforeClosing_false
+5:03:32 Microsoft.Shutdown.TabStripModel.InternalCloseTabsImpl_ClosedAll
+5:03:32 Microsoft.Shutdown.TabStripModel.SendDetachWebContentsNotifications
+5:03:32 Microsoft.UnloadController.ClearUnloadState
+5:03:32 Browser2 Close Tab2 at 0
+5:03:32 Tab2 WebContentsDestroyed
+5:03:32 Microsoft.UnloadController.TabStripEmpty
+5:03:32 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+5:03:32 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+5:03:32 Microsoft.Shutdown.OnWindowClosing
+5:03:32 Microsoft.UnloadController.IsUnclosableApp_IsNotWebApp
+5:03:32 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+5:03:32 Microsoft.Shutdown.OnWindowClosingPostClearBrowsingData_NoBrowsingDataCleared
+5:03:32 Widget Closed: BrowserWidget
+5:03:32 Microsoft.UnloadController.HasCompletedUnloadProcessing_True
+5:03:32 Microsoft.Shutdown.OnWindowClosing
+5:03:32 Microsoft.Shutdown.OnWindowClosing_DeleteScheduled
+5:03:32 Microsoft.Last_Browser_Removed
+5:03:33 Microsoft.Shutdown.ShutdownIfNoBrowsers
+5:03:33 Microsoft.Shutdown.SetTryingToQuit_Quitting
+5:03:33 Microsoft.Shutdown.NotifyAppTerminating
+5:03:33 Microsoft.Shutdown.OnAppExiting
+5:03:33 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura
+5:03:33 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.NotificationUIManager_StartShutdown
+5:03:33 Microsoft.Shutdown.HandleAppExitingForPlatform_Aura.CloseAllSecondaryWidgets
+5:03:33 Shutdown

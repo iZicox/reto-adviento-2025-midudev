@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\Users\franc\OneDrive\Escritorio\repositorios\reto-adviento-2025-midudev\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+1704979481.index
+4267612185.index
